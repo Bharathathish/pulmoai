@@ -1,0 +1,13 @@
+Overall Accuracy: 0.7956
+
+                      precision    recall  f1-score   support
+
+ Bacterial_Pneumonia     0.6397    0.7270    0.6806       403
+Corona_Virus_Disease     0.9258    0.8894    0.9073       407
+              Normal     0.8086    0.9307    0.8654       404
+        Tuberculosis     0.9218    0.9534    0.9373       408
+     Viral_Pneumonia     0.6609    0.4739    0.5520       403
+
+            accuracy                         0.7956      2025
+           macro avg     0.7914    0.7949    0.7885      2025
+        weighted avg     0.7920    0.7956    0.7892      2025
